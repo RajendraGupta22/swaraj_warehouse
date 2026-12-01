@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Django local data and secrets
+.env
+.env.local
+.env.*.local
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" aria-hidden="true">
+  <rect width="360" height="160" rx="12" fill="#e8f0fe"/>
+  <rect x="20" y="122" width="320" height="6" rx="3" fill="#0b3d91" opacity=".25"/>
+  <g stroke="#0b3d91" stroke-width="3" fill="none"><path d="M40 122V40M140 122V40M240 122V40M40 40h100M40 80h100M140 40h100M140 80h100M240 40h80M240 80h80"/></g>
+  <rect x="48" y="50" width="30" height="26" rx="2" fill="#f59e0b"/><rect x="88" y="50" width="30" height="26" rx="2" fill="#2e7d32"/>
+  <rect x="48" y="90" width="30" height="26" rx="2" fill="#2e7d32"/><rect x="148" y="50" width="30" height="26" rx="2" fill="#0b3d91"/>
+  <rect x="188" y="90" width="30" height="26" rx="2" fill="#f59e0b"/><rect x="248" y="50" width="30" height="26" rx="2" fill="#2e7d32"/>
+  <g transform="translate(290 96)"><rect width="44" height="22" rx="4" fill="#0b3d91"/><circle cx="10" cy="26" r="5" fill="#333"/><circle cx="34" cy="26" r="5" fill="#333"/><rect x="8" y="-8" width="20" height="8" rx="2" fill="#f59e0b"/></g>
+</svg>
